@@ -1,0 +1,93 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Kanban Board MVP" [level=1] [ref=e4]
+      - paragraph [ref=e5]: Five fixed columns with drag and drop, add/delete cards, and editable column names.
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - heading "Backlog" [level=2] [ref=e9]
+          - button "Rename column" [ref=e10] [cursor=pointer]: Rename
+        - generic [ref=e11]:
+          - button "Card Playwright card" [active] [ref=e12] [cursor=pointer]:
+            - generic [ref=e13]:
+              - heading "Playwright card" [level=3] [ref=e14]
+              - button "Delete card" [ref=e15]: ✕
+            - paragraph [ref=e16]: E2E validation
+          - button "Card Design project board" [ref=e17] [cursor=pointer]:
+            - generic [ref=e18]:
+              - heading "Design project board" [level=3] [ref=e19]
+              - button "Delete card" [ref=e20]: ✕
+            - paragraph [ref=e21]: Create wireframes and style guide
+        - generic [ref=e22]:
+          - textbox "New card title" [ref=e23]:
+            - /placeholder: Card title
+          - textbox "New card description" [ref=e24]:
+            - /placeholder: Description
+          - button "Add Card" [ref=e25] [cursor=pointer]
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - heading "To Do" [level=2] [ref=e28]
+          - button "Rename column" [ref=e29] [cursor=pointer]: Rename
+        - button "Card Set up repo" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]:
+            - heading "Set up repo" [level=3] [ref=e33]
+            - button "Delete card" [ref=e34]: ✕
+          - paragraph [ref=e35]: Initialize codebase and CI
+        - generic [ref=e36]:
+          - textbox "New card title" [ref=e37]:
+            - /placeholder: Card title
+          - textbox "New card description" [ref=e38]:
+            - /placeholder: Description
+          - button "Add Card" [ref=e39] [cursor=pointer]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - heading "In Progress" [level=2] [ref=e42]
+          - button "Rename column" [ref=e43] [cursor=pointer]: Rename
+        - button "Card Implement DnD" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]:
+            - heading "Implement DnD" [level=3] [ref=e47]
+            - button "Delete card" [ref=e48]: ✕
+          - paragraph [ref=e49]: Add drag-drop UX and state management
+        - generic [ref=e50]:
+          - textbox "New card title" [ref=e51]:
+            - /placeholder: Card title
+          - textbox "New card description" [ref=e52]:
+            - /placeholder: Description
+          - button "Add Card" [ref=e53] [cursor=pointer]
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - heading "Review" [level=2] [ref=e56]
+          - button "Rename column" [ref=e57] [cursor=pointer]: Rename
+        - button "Card Write tests" [ref=e59] [cursor=pointer]:
+          - generic [ref=e60]:
+            - heading "Write tests" [level=3] [ref=e61]
+            - button "Delete card" [ref=e62]: ✕
+          - paragraph [ref=e63]: Unit and integration coverage
+        - generic [ref=e64]:
+          - textbox "New card title" [ref=e65]:
+            - /placeholder: Card title
+          - textbox "New card description" [ref=e66]:
+            - /placeholder: Description
+          - button "Add Card" [ref=e67] [cursor=pointer]
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - heading "Done" [level=2] [ref=e70]
+          - button "Rename column" [ref=e71] [cursor=pointer]: Rename
+        - button "Card Project scaffold" [ref=e73] [cursor=pointer]:
+          - generic [ref=e74]:
+            - heading "Project scaffold" [level=3] [ref=e75]
+            - button "Delete card" [ref=e76]: ✕
+          - paragraph [ref=e77]: Initialize project structure
+        - generic [ref=e78]:
+          - textbox "New card title" [ref=e79]:
+            - /placeholder: Card title
+          - textbox "New card description" [ref=e80]:
+            - /placeholder: Description
+          - button "Add Card" [ref=e81] [cursor=pointer]
+  - alert [ref=e82]
+  - status [ref=e83]
+```
